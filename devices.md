@@ -1,1 +1,1 @@
-more to come
+![Device Configuration Dialog](img/img_deviceConfigDialog.png)
