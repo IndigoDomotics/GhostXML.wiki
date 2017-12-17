@@ -1,4 +1,5 @@
 *My Device Appears to be Stuck on 'Processing'. What Gives?*  
+
 There are at least two conditions that can lead this to occur:
 1) If a data source takes longer to parse than the refresh cycle 
 time set in the device's preferences, it may never actually finish
