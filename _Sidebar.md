@@ -2,6 +2,7 @@
 [actions](https://github.com/IndigoDomotics/GhostXML/wiki/actions)  
 [bug reports](https://github.com/IndigoDomotics/GhostXML/wiki/features_and_bugs)  
 [configuration](https://github.com/IndigoDomotics/GhostXML/wiki/configuration)  
+[dependiencies](https://github.com/IndigoDomotics/GhostXML/wiki/dependencies)  
 [devices](https://github.com/IndigoDomotics/GhostXML/wiki/devices)  
 [download](https://github.com/IndigoDomotics/GhostXML/releases)  
 [feature requests](https://github.com/IndigoDomotics/GhostXML/wiki/features_and_bugs)  
