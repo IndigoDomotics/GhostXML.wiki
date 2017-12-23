@@ -1,4 +1,4 @@
-*My Device Appears to be Stuck on 'Processing'. What Gives?*  
+**_My Device Appears to be Stuck on 'Processing'. What Gives?_**  
 
 There are at least two conditions that can lead this to occur:
 1) If a data source takes longer to parse than the refresh cycle 
@@ -15,8 +15,8 @@ job.
 
 In either case, any other GhostXML devices should not be affected.
 
-*My Device's Authentication Doesn't Appear to be Working. What 
-Gives?*  
+**_My Device's Authentication Doesn't Appear to be Working. What 
+Gives?_**  
   
 If your feed's data source requires authentication, it might be
 one of two types: digest or basic.
@@ -39,8 +39,8 @@ Note that digest authentication is the preferred method since
 basic authentication sends your username and password as 
 clear text (unencrypted text) which may be viewed by anyone.
 
-*I See the Plugin Supports Both XML and JSON. So why is it 
-Called Ghost_XML_?*  
+**_I See the Plugin Supports Both XML and JSON. So why is it 
+Called GhostXML?_**  
 
 That's a good question.  When the plugin was originally 
 introduced, it only supported XML. After it was released, 
