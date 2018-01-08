@@ -27,7 +27,7 @@ password as long as the resource supports basic or digest
 authentication. If authentication is required for your 
 resource, tick the Use Authentication box and enter the 
 appropriate credentials. It is up to you to determine whether
-basic or degest authentication is appropriate for your
+basic or digest authentication is appropriate for your
 resource.
 
 - *Enable Substitutions*  
