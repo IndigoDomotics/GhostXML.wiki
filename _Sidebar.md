@@ -9,6 +9,7 @@
 [faqs](https://github.com/IndigoDomotics/GhostXML/wiki/frequently-asked-questions)  
 [installation](https://github.com/IndigoDomotics/GhostXML/wiki/installation)  
 [menu items](https://github.com/IndigoDomotics/GhostXML/wiki/menu-items)  
+[privacy](https://github.com/IndigoDomotics/GhostXML/wiki/privacy)  
 [pull requests](https://github.com/IndigoDomotics/GhostXML/wiki/pull-requests)  
 [requirements](https://github.com/IndigoDomotics/GhostXML/wiki/requirements)  
 [scripting](https://github.com/IndigoDomotics/GhostXML/wiki/scripting)  
