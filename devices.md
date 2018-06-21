@@ -22,14 +22,24 @@ like this:
   `file:///Users/username/filename.xml`
 
 - *Use Authentication*  
- The plugin supports resources that require a username and 
+  The plugin supports resources that require a username and 
 password as long as the resource supports basic, digest, or token  
 authentication. If authentication is required for your 
 resource, select the appropriate method and enter the 
 required credentials. It is up to you to determine whether
 basic, digest or token authentication is appropriate for your
 resource. (Note that older versions of the plugin also required users
-to tick the 'Use Authentication' box. This is no longer required.)
+to tick the 'Use Authentication' box. This is no longer required.)  
+
+  Token auth: Supports a limited token authentication scheme in which:  
+  1) the token is requested in an HTML POST request is sent to the URL 
+provided in Link URL in the form: "pwd": "{{<PASSWORD>}}} and  
+  1) The token can be added at the end of each request in the form: 
+?access_token=<TOKEN>
+
+  This has been demonstrated to work with the RainMachine irrigation 
+controller. Other services might also work. Post questions to the Indigo forum.
+
 
 - *Enable Substitutions*  
   The plugin supports variable substitutions for customizing 
