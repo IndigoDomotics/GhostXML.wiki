@@ -10,6 +10,13 @@ the data updated.  It is recommended that you set this value
 to the longest useful time. Some data sources may only need
 to be updated once per day.
 
+- *Timeout*  
+  The timeout frequency controls how long the plugin will wait for your
+data source to respond. If the data source hasn't responded within the 
+set time, the process call will be killed. The device will try again at
+regular intervals. You will receive a log message if the plugin has found 
+a need to kill a process call.
+
 - *URL/Path*  
   This is the full URL to the JSON or XML data source. It can be
 an online resource or a local file. The path should be constructed 
