@@ -98,7 +98,8 @@ particular API and is known to work):
     
     *Given the advanced nature of raw curl commands, the source-specific natures of the commands 
 required, and the complexities of proper formatting, it is not possible to guarantee support in 
-order to make this feature work for your application. Post questions to the Indigo forums.*
+order to make this feature work for your application. Should you find yourself
+unable to make it work, post questions to the Indigo forums.*
 
 - **Enable Substitutions**  
   The plugin supports variable substitutions for customizing 
