@@ -32,8 +32,8 @@ like this:
 ![Plugin Configuration Dialog](img/img_deviceConfigDialogAuthTypes.png)
   
   The plugin supports resources that require different types of 
-authentication, such as when a site requires a username and 
-password as long as the resource supports basic, digest, or token 
+authentication--such as when a site requires a username and 
+password--as long as the resource supports basic, digest, or token 
 authentication. If authentication is required for your 
 resource, select the appropriate method and enter the 
 required credentials. It is up to you to determine whether
@@ -65,12 +65,13 @@ able to intercept your credentials.
 
     Token authentication: Supports a limited token authentication scheme in which:  
     1) the token is requested in an HTML POST request is sent to the URL 
-provided in Link URL in the form: `"pwd": "{{<PASSWORD>}}}` and  
+provided in Link URL in the form: `"pwd": "{{<PASSWORD>}}}"` and  
     1) The token can be added at the end of each request in the form: 
     `?access_token=<TOKEN>`
 
     This has been demonstrated to work with the RainMachine irrigation 
-controller. Other services might also work. Post questions to the Indigo forum.
+controller. Other services might also work. Should you find yourself unable to 
+make it work, post questions to the Indigo forum.
 
   - *Raw Curl*  
 ![Plugin Configuration Dialog](img/img_authTypeRaw.png)
@@ -79,14 +80,15 @@ controller. Other services might also work. Post questions to the Indigo forum.
 require a very specific (and picky) formatting of commands. To use a raw
 curl command, enter the base url information in the URL/Path field. Then add
 individual curl commands within the Curl Commands field. Each command should 
-be entered on its own line (or as one continuous string (no quotes), and the 
+be entered on its own line (or as one continuous string with no quotes), and the 
 commands should not contain any stray  spaces or returns within the Curl 
 Commands field. To advance to a new line within the Curl Commands field, hold 
 down the OPTION key while hitting enter. Note that each line (with the notable 
 exception of the last line) is followed by a space and a backslash (without 
 quotes): ` " \"` to escape the linebreak.
 
-    Example curl command formatting (this formatting is known to work):
+    The following is an example a curl command string (this formatting is for a 
+particular API and is known to work):
     ```
     -H "Authorization: Bearer [API KEY VALUE]" \
     -H "Content-Type: application/json" \
