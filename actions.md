@@ -18,7 +18,7 @@ the frequency when the lawnmower is charging.
   1. Create an Indigo Trigger that fires when the mower device state becomes "Mowing" 
 (or whatever is the appropriate state value for your purpose.) This trigger will 
 fire the MOWING action item.
-  1. Create an Indigo Trigger that fires when the mower device state becomse "Charging" 
+  1. Create an Indigo Trigger that fires when the mower device state becomes "Charging" 
 (or whatever is the appropriate state value for your purpose.) This trigger will 
 fire the CHARGING action item.
 

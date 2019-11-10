@@ -8,7 +8,7 @@ these in turn.
 - *Server Timeout*  
   The server timeout setting controls how long the plugin will
 wait for each data source to respond. If the timeout is 
-reashed, the plugin will cancel the update and try at the
+reached, the plugin will cancel the update and try at the
 next scheduled update time. This way, an individual device 
 will not be stuck forever waiting for a source that isn't
 there.
@@ -24,7 +24,7 @@ collect any information about usage. All personal information
 is stored on the user’s machine.
 
 - *Debugging*  
-  If things aren’t working the way that you expect them to, 
+  If things aren't working the way that you expect them to, 
 turning on the debugging facility within the plugin can help 
 us isolate the cause, and the output is tremendously useful 
 when reporting bugs. There are three levels of debug 

@@ -47,7 +47,7 @@ the device configuration. Enable digest authentication by
 checking the appropriate box and entering your username and 
 password. If digest authentication doesn't work for you, you 
 should try basic authentication (described below). Digest 
-authentication is the preferred authentication method becuase 
+authentication is the preferred authentication method because 
 it sends your username and password as encrypted text.
 
 - *Basic Authentication*  
