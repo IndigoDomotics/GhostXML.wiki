@@ -1,5 +1,3 @@
-![Device Configuration Dialog](img/img_deviceConfigDialog.png)
-
 - **Device Type**  
   The plugin presently supports two types of data devices--String
 Type and Real Type. As you might expect, selecting the String Type
@@ -8,10 +6,12 @@ try to coerce device states into booleans, floats, strings, etc.
 Choose the proper feed type using the dropdown list when defining
 the device.
 
-Note that the plugin supports changing back and forth between 
+  Note that the plugin supports changing back and forth between 
 device types. In other words, a device initially established as 
 a String Type can be changed to a Real Type without recreating the 
 device.
+
+![Device Configuration Dialog](img/img_deviceConfigDialog.png)
 
 - **Feed Type**  
   The plugin presently supports two types of data sources--JSON
@@ -30,6 +30,13 @@ set time, the process call will be killed. The device will try again at
 regular intervals. You will receive a log message if the plugin has found 
 a need to kill a process call.
 
+- **Max Retries**  
+  The Max Retries feature controls how many times the plugin will 
+attempt to connect to the data service before automatically disabling 
+itself. If the limit is exceeded, the plugin will disable the device 
+and (if configured) fire a trigger that can be used to notify the 
+user that the device has been disabled.
+  
 - **URL/Path**  
   This is the full URL to the JSON or XML data source. It can be
 an online resource or a local file. The path should be constructed 
