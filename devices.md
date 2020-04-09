@@ -1,5 +1,18 @@
 ![Device Configuration Dialog](img/img_deviceConfigDialog.png)
 
+- **Device Type**  
+  The plugin presently supports two types of data devices--String
+Type and Real Type. As you might expect, selecting the String Type
+device will save all device states as strings. The Real Type will
+try to coerce device states into booleans, floats, strings, etc. 
+Choose the proper feed type using the dropdown list when defining
+the device.
+
+Note that the plugin supports changing back and forth between 
+device types. In other words, a device initially established as 
+a String Type can be changed to a Real Type without recreating the 
+device.
+
 - **Feed Type**  
   The plugin presently supports two types of data sources--JSON
 and XML. Choose the proper feed type using the dropdown list.
