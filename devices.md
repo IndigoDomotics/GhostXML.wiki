@@ -71,6 +71,14 @@ are sent (by definition) as clear text. Anyone that can intercept the call
 will be able to see your username and password. Basic authentication should 
 generally only be used when another layer of security is available (like 
 using https:// or for traffic limited to your local LAN.)
+    
+  - *Bearer*  
+![Plugin Configuration Dialog](img/img_authTypeBasic.png)
+
+    Bearer authentication uses a token to confirm authority. Use this type
+of authentication only when bearer authentication is required by the target
+server. Use caution with bearer authentication as your token is sent as clear 
+text. Anyone that can intercept the call will be able to see your token.
 
   - *Digest*  
 ![Plugin Configuration Dialog](img/img_authTypeDigest.png)
