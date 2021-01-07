@@ -1,4 +1,4 @@
-- *Adjust Device Refresh Time*  
+### Adjust Device Refresh Time  
   Invoking this action item will allow you to programmatically change the 
 refresh frequency of an individual device. Perhaps an example would help to 
 explain it best.
@@ -22,19 +22,27 @@ fire the MOWING action item.
 (or whatever is the appropriate state value for your purpose.) This trigger will 
 fire the CHARGING action item.
 
-  Note 1: all GhostXML device states are stored as strings, so you'll need
-to convert them as needed for comparisons other than string comparisons.
+  Note 1: if you elect to use the String Type device, all 
+  GhostXML device states are stored as strings, so you'll need
+  to convert them as needed for comparisons other than string 
+  comparisons.
 
-  Note 2: when you have set the refresh frequency of a GhostXML device to something 
-other than a standard refresh frequency, the device's configuration dialog will 
-show "Custom". You can change the value from Custom to a standard frequency from 
-the device configuration dialog at any time if you choose.
+  Note 2: when you have set the refresh frequency of a GhostXML 
+  device to something other than a standard refresh frequency, 
+  the device's configuration dialog will show "Custom". You 
+  can change the value from Custom to a standard frequency 
+  from the device configuration dialog at any time if you 
+  choose.
 
-- *Refresh Data for All Devices*  
+---
+
+### Refresh Data for All Devices  
   Invoking this action item will cause all  devices to refresh their 
 data. It will not cause a new CSV observations to be saved.
 
-- *Refresh Data for Device*  
+---
+
+### Refresh Data for Device  
   Invoking this action item will cause a single specified device to refresh its 
 its data. It will not cause a new CSV observation to be saved.
 
