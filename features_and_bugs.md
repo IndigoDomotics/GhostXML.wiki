@@ -1,3 +1,5 @@
+## Features and Bugs
+
 The best way to request features and to report undocumented features (bugs) 
 is via the Indigo Forums. An alternative is to send me a Private Message 
 via the Indigo Forums—which is, in fact, the preferred way if your debug 

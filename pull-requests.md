@@ -1,3 +1,5 @@
+## Pull Requests
+
 The GhostXML plugin is meant to be a collaborative, community
 effort.  If you have suggestions for new features or improvements to the
 existing code, please consider issuing a pull request.

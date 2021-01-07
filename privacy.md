@@ -1,5 +1,6 @@
-**_Privacy Statement_**  
+## Privacy
 
+#### Privacy Statement
 The GhostXML plugin does not collect or remotely maintain any user 
 information. Any user information is maintained locally on the users' 
 machine. 

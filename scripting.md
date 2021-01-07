@@ -1,7 +1,16 @@
-***Under construction.***
+## Scripting
+
+You can invoke plugin actions through Python code using the 
+steps outlined below. Each action may be different in the 
+way the method is uses, so it's best to follow the steps for 
+that particular action.
 
 The bundle identifier for the Matplotlib plugin is:  
 `com.fogbert.indigoplugin.GhostXML`
+
+[Adjust Device Refresh Time](#adjust-device-refresh-time)  
+[Refresh Data For All Devices](#refresh-data-for-all-devices)  
+[Refresh Data for Device](#refresh-data-for-device)  
 
 ---
 

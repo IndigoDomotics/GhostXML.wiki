@@ -13,6 +13,6 @@
 [pull requests](https://github.com/IndigoDomotics/GhostXML/wiki/pull-requests)  
 [requirements](https://github.com/IndigoDomotics/GhostXML/wiki/requirements)  
 [scripting](https://github.com/IndigoDomotics/GhostXML/wiki/scripting)  
-[triggers](https://github.com/IndigoDomotics/GhostXML/wiki/triggers)  
 [testimonials](https://github.com/IndigoDomotics/GhostXML/wiki/testimonials)  
+[triggers](https://github.com/IndigoDomotics/GhostXML/wiki/triggers)  
 [tutorials](https://github.com/IndigoDomotics/GhostXML/wiki/tutorials)  

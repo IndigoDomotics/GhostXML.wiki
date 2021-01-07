@@ -1,7 +1,9 @@
+## Tutorials
+
 ### Automatic Device (Re)enabling
   One of the features of the GhostXML plugin is that it will automatically disable 
 a device when communication has been unsuccessful (you can adjust the number of 
-failed attempts before the device is disabled).  This feature is meant to protect 
+failed attempts before the device is disabled). This feature is meant to protect 
 Indigo resources by reducing unproductive communication effort.  However, it may be 
 desirable to automatically re-attempt communication at a later time to let the 
 system "repair itself".

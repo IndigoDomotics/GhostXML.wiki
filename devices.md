@@ -1,4 +1,6 @@
-**Device Type**    
+## Devices
+
+### Device Type    
 The plugin presently supports two types of data devices--String
 Type and Real Type. As you might expect, selecting the String Type
 device will save all device states as strings. The Real Type will
@@ -13,37 +15,37 @@ device.
 
 ![Device Configuration Dialog](img/img_deviceConfigDialog.png)
 
-**Feed Type**  
+### Feed Type  
 The plugin presently supports two types of data sources--JSON
 and XML. Choose the proper feed type using the dropdown list.
 
-**Refresh Frequency**  
+### Refresh Frequency  
 The refresh frequency controls how often you would like to have
 the data updated.  It is recommended that you set this value
 to the longest useful time. Some data sources may only need
 to be updated once per day.
 
-**Timeout**  
+### Timeout  
 The timeout frequency controls how long the plugin will wait for your
 data source to respond. If the data source hasn't responded within the 
 set time, the process call will be killed. The device will try again at
 regular intervals. You will receive a log message if the plugin has found 
 a need to kill a process call.
 
-**Max Retries**  
+### Max Retries  
 The Max Retries feature controls how many times the plugin will 
 attempt to connect to the data service before automatically disabling 
 itself. If the limit is exceeded, the plugin will disable the device 
 and (if configured) fire a trigger that can be used to notify the 
 user that the device has been disabled.
 
-**Disable SQL Logging**
+### Disable SQL Logging
 This feature will keep Indigo from logging the state changes of 
 the subject device. New devices have this feature turned on by 
 default. Unchecking this box will result in all state changes 
 being picked up in SQL logging.
   
-**URL/Path**  
+### URL/Path  
 This is the full URL to the JSON or XML data source. It can be
 an online resource or a local file. The path should be constructed 
 like this:
@@ -56,7 +58,7 @@ Local File
 `file:///Users/username/filename.json`  
 `file:///Users/username/filename.xml`
 
-**Authentication**  
+### Authentication  
 ![Plugin Configuration Dialog](img/img_deviceConfigDialogAuthTypes.png)
   
 The plugin supports resources that require different types of 
@@ -69,7 +71,7 @@ basic, digest or token authentication is appropriate for your
 resource. *(Note that older versions of the plugin also required users
 to tick a 'Use Authentication' box. This is no longer required.)*
 
-*Basic*  
+#### Basic  
 ![Plugin Configuration Dialog](img/img_authTypeBasic.png)
 
 Basic authentication uses a simple username/password scheme. Use this type
@@ -80,7 +82,7 @@ will be able to see your username and password. Basic authentication should
 generally only be used when another layer of security is available (like 
 using https:// or for traffic limited to your local LAN.)
     
-*Bearer*  
+#### Bearer
 ![Plugin Configuration Dialog](img/img_authTypeBasic.png)
 
 Bearer authentication uses a token to confirm authority. Use this type
@@ -88,7 +90,7 @@ of authentication only when bearer authentication is required by the target
 server. Use caution with bearer authentication as your token is sent as clear 
 text. Anyone that can intercept the call will be able to see your token.
 
-*Digest*  
+#### Digest  
 ![Plugin Configuration Dialog](img/img_authTypeDigest.png)
 
 Digest authentication uses a higher level of security than basic
@@ -96,7 +98,7 @@ authentication. With digest authentication, your username and password are
 encrypted before transmission, making it more difficult for someone to be
 able to intercept your credentials.
 
-*Token*  
+#### Token  
 ![Plugin Configuration Dialog](img/img_authTypeToken.png)
 
 Token authentication: Supports a limited token authentication scheme in which:  
@@ -109,7 +111,7 @@ This has been demonstrated to work with the RainMachine irrigation
 controller. Other services might also work. Should you find yourself unable to 
 make it work, post questions to the Indigo forum.
 
-*Raw Curl*  
+#### Raw Curl  
 ![Plugin Configuration Dialog](img/img_authTypeRaw.png)
 
 It is recommended that only advanced users use raw curl commands, which
@@ -138,7 +140,7 @@ required, and the complexities of proper formatting, it is not possible to guara
 order to make this feature work for your application. Should you find yourself
 unable to make it work, post questions to the Indigo forums.*
 
-**Enable Substitutions**  
+### Enable Substitutions  
 The plugin supports variable substitutions for customizing 
 the resource feed even more.
 

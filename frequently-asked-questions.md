@@ -1,4 +1,6 @@
-**_My Device Appears to be Stuck on 'Processing'. What Gives?_**  
+## Frequently Asked Questions 
+
+### My Device Appears to be Stuck on 'Processing'. What gives?  
 
   There are at least two conditions that can lead this to occur:
   
@@ -16,13 +18,12 @@ job.
 
   In either case, any other GhostXML devices should not be affected.
 
-**_My Device's Authentication Doesn't Appear to be Working. What 
-Gives?_**  
+### My Device's Authentication Doesn't Appear to be Working. What gives?  
   
   If your feed's data source requires authentication, it might be
 one of two types: digest or basic.
 
-**_My Device says that there is a 'parse error'. What gives?_**  
+### My Device says that there is a 'parse error'. What gives?  
   
   If your data source is reporting a parse error, it could be a 
 number of things. The single most common error is due to the 
@@ -41,7 +42,7 @@ parse errors to the forums.
 
   It is also a possibility that there is a bug in the plugin. 
 
-- *Digest Authentication*  
+#### Digest Authentication  
   The GhostXML plugin supports digest authentication within 
 the device configuration. Enable digest authentication by 
 checking the appropriate box and entering your username and 
@@ -50,7 +51,7 @@ should try basic authentication (described below). Digest
 authentication is the preferred authentication method because 
 it sends your username and password as encrypted text.
 
-- *Basic Authentication*  
+#### Basic Authentication  
   Basic authentication using the plugin is achieved by adding 
 your username and password as a part of the feed's URL. This 
 is done using the following convention: 
@@ -59,9 +60,7 @@ Note that digest authentication is the preferred method since
 basic authentication sends your username and password as 
 clear text (unencrypted text) which may be viewed by anyone.
 
-**_I See the Plugin Supports Both XML and JSON. So why is it 
-Called GhostXML?_**  
-
+### I See the Plugin Supports Both XML and JSON. So why is it Called GhostXML?
   That's a good question.  When the plugin was originally 
 introduced, it only supported XML. After it was released, 
 someone suggested adding JSON to the plugin's repertoire.
