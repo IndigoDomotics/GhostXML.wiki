@@ -22,7 +22,7 @@
   ```
 
   <kbd>adjust_refresh_time_for_dev</kbd>  
-  <kbd>0</kbd> (Device ID - int - required)  
+  <kbd>1186207654</kbd> (Device ID - int - required)  
   <kbd>{'new_refresh_freq': `refresh frequency`}</kbd> (seconds - int - required)
 
   If successful, the plugin is silent. If you receive a 
@@ -55,7 +55,7 @@
   plugin.executeAction("refresh_data_for_dev", 1186207654)
   ```
   <kbd>refresh_data_for_dev</kbd>    
-  <kbd>0</kbd> (Device ID - int - required)
+  <kbd>1186207654</kbd> (Device ID - int - required)
 
   The device does not require any other parameters. If you include a props 
   dictionary it will be ignored. If you receive a `ValueError`, it is likely 
