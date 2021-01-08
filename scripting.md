@@ -30,6 +30,8 @@
   check your call to `executeAction()` to ensure your 
   parameters are correct and in the proper order. 
 
+---
+
 ### Refresh Data For All Devices
   You can invoke the Indigo Action item <kbd>Refresh Data For 
   All Devices</kbd> through a simple Python script:
@@ -45,6 +47,8 @@
   calling this Action would result in an error. However, if 
   you call this action with no plugin devices enabled, a 
   warning message will be written to the Events log.
+
+---
 
 ### Refresh Data For Device
   You can invoke the Indigo Action item <kbd>Refresh Data For 
