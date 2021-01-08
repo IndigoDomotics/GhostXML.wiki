@@ -1,5 +1,3 @@
-## Frequently Asked Questions 
-
 ### My Device Appears to be Stuck on 'Processing'. What gives?  
 
   There are at least two conditions that can lead this to occur:

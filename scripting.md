@@ -1,5 +1,3 @@
-## Scripting
-
   You can invoke plugin actions through Python code using the 
   steps outlined below. Each action may be different in the 
   way the method is uses, so it's best to follow the steps for 

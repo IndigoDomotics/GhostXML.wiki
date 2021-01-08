@@ -1,5 +1,3 @@
-## Menu Items
-
 ![Menu Items](img/img_menuItems.png)
 
 #### Enable/Disable  

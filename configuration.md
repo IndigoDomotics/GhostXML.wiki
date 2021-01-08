@@ -1,4 +1,3 @@
-## Configuration
   All settings that affect the plugin’s overall operations are 
   found in the Plugin Configuration dialog. The settings are 
   divided into three sections: Server Timeout, Update 

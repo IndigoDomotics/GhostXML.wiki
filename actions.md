@@ -1,5 +1,3 @@
-## Actions
-
 ### Adjust Device Refresh Time  
   Invoking this action item will allow you to programmatically change the 
   refresh frequency of an individual device. Perhaps an example would help to 

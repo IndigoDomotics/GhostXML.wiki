@@ -1,5 +1,3 @@
-## Tutorials
-
 ### Automatic Device (Re)enabling
    One of the features of the GhostXML plugin is that it will automatically disable
    a device when communication has been unsuccessful (you can adjust the number of 
