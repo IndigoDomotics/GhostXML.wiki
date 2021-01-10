@@ -8,6 +8,7 @@
 [forum](https://forums.indigodomo.com/viewforum.php?f=219)  
 [faqs](https://github.com/IndigoDomotics/GhostXML/wiki/frequently-asked-questions)  
 [installation](https://github.com/IndigoDomotics/GhostXML/wiki/installation)  
+[license](https://github.com/IndigoDomotics/GhostXML/wiki/license)  
 [menu items](https://github.com/IndigoDomotics/GhostXML/wiki/menu-items)  
 [privacy](https://github.com/IndigoDomotics/GhostXML/wiki/privacy)  
 [pull requests](https://github.com/IndigoDomotics/GhostXML/wiki/pull-requests)  
