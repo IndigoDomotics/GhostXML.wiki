@@ -5,7 +5,7 @@
 [devices](https://github.com/IndigoDomotics/GhostXML/wiki/devices)  
 [download](https://github.com/IndigoDomotics/GhostXML/releases)  
 [feature requests](https://github.com/IndigoDomotics/GhostXML/wiki/features-and-bugs)  
-[forum](https://forums.indigodomo.com/viewforum.php?f=219)  
+[forum](https://forums.indigodomo.com/viewforum.php?f=249)  
 [faqs](https://github.com/IndigoDomotics/GhostXML/wiki/frequently-asked-questions)  
 [installation](https://github.com/IndigoDomotics/GhostXML/wiki/installation)  
 [license](https://github.com/IndigoDomotics/GhostXML/wiki/license)  
