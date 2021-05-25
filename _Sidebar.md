@@ -16,5 +16,4 @@
 [scripting](https://github.com/IndigoDomotics/GhostXML/wiki/scripting)  
 [testimonials](https://github.com/IndigoDomotics/GhostXML/wiki/testimonials)  
 [triggers](https://github.com/IndigoDomotics/GhostXML/wiki/triggers)  
-[tutorials](https://github.com/IndigoDomotics/GhostXML/wiki/tutorials)  
-x
+[tutorials](https://github.com/IndigoDomotics/GhostXML/wiki/tutorials)
