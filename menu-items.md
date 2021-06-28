@@ -18,7 +18,7 @@
   
 #### Configure...  
   Select this option to open the 
-  [plugin configuration dialog](configuration.md).
+  [plugin configuration dialog](https://github.com/IndigoDomotics/GhostXML/wiki/configuration).
   
 #### About GhostXML  
   Select this option to load the GhostXML Indigo forum.

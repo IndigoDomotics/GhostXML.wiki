@@ -3,5 +3,5 @@
   existing code, please consider issuing a pull request.
 
   If you don't know what a pull request is, it's probably best to
-  issue a [feature request](features_and_bugs.md) or 
-  [bug report](features_and_bugs.md) instead.
+  issue a [feature request](https://github.com/IndigoDomotics/GhostXML/wiki/features-and-bugs) or 
+  [bug report](https://github.com/IndigoDomotics/GhostXML/wiki/features-and-bugs) instead.
