@@ -16,10 +16,10 @@
   You can invoke the Indigo Action item <kbd>Adjust Device Refresh 
   Time</kbd> through a simple Python script:
 
-  ```python
-  plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.GhostXML")
-  plugin.executeAction("adjust_refresh_time_for_dev", 1186207654, {'new_refresh_freq': 60})
-  ```
+```python
+plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.GhostXML")
+plugin.executeAction("adjust_refresh_time_for_dev", 1186207654, {'new_refresh_freq': 60})
+```
 
   <kbd>adjust_refresh_time_for_dev</kbd>  
   <kbd>1186207654</kbd> (Device ID - int - required)  
@@ -36,10 +36,10 @@
   You can invoke the Indigo Action item <kbd>Refresh Data For 
   All Devices</kbd> through a simple Python script:
 
-  ```python
-  plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.GhostXML")
-  plugin.executeAction("refresh_data")
-  ```
+```python
+plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.GhostXML")
+plugin.executeAction("refresh_data")
+```
 
   <kbd>refresh_data</kbd>
 
@@ -54,10 +54,10 @@
   You can invoke the Indigo Action item <kbd>Refresh Data For 
   Device</kbd> through a simple Python script:
 
-  ```python
-  plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.GhostXML")
-  plugin.executeAction("refresh_data_for_dev", 1186207654)
-  ```
+```python
+plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.GhostXML")
+plugin.executeAction("refresh_data_for_dev", 1186207654)
+```
   <kbd>refresh_data_for_dev</kbd>    
   <kbd>1186207654</kbd> (Device ID - int - required)
 

@@ -142,7 +142,7 @@
 
   First, create the Indigo variable that will contain
   the custom setting.  Second, within the GhostXML device
-  configuration dialog box, tick the Enable Substitutions box
+  configuration dialog box, tick the "Enable Substitutions" box
   (if it's not already ticked). Enter the variable ID into the
   appropriate box and add the substitution to the URL by 
   including it in brackets like so `[A]` and `[B]`
