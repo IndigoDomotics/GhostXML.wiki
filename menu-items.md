@@ -20,17 +20,20 @@
   Select this option to open the 
   [plugin configuration dialog](https://github.com/IndigoDomotics/GhostXML/wiki/configuration).
   
+#### Show in Plugin Store...  
+  Select this option to open the Indigo Plugin Store to the 
+  plugin's page.
+  
+#### Copy Plugin ID  
+  Select this option to get a copy of the plugin identifier
+  which is `com.fogbert.indigoplugin.GhostXML`.
+  
 #### About GhostXML  
   Select this option to load the GhostXML Indigo forum.
   
-#### Disable/Enable All Devices  
+#### Disable/Enable All Plugin Devices  
   Select these options to enable or disable all GhostXML 
   plugin devices.
-  
-#### Check for Plugin Updates  
-  Selecting this option will check to determine whether you 
-  are running the most recent version of the plugin. This 
-  requires an active Internet connection.
   
 #### Refresh Data Now  
   Use this function to initiate a refresh cycle 
@@ -38,9 +41,3 @@
   plugin to update on its own. Selecting this function will 
   affect the timing of the next scheduled refresh cycle (resets
   the update timer.)
-  
-#### Toggle Debugging  
-  Use this function to turn debugging on or off. If turning 
-  debug logging on, the debug level will be set to the current 
-  debug level preference listed under the Plugin Configuration 
-  options dialog.
