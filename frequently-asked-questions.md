@@ -20,7 +20,7 @@
   There is also a possibility that the data feed is improperly formatted. You can test this in a number of ways, but 
   one way is to try to open the feed directly in a web browser. This test will not detect all possible errors. For 
   example, an XML file might contain a special character called a `BOM` (Byte Order Mark). Technically, these should 
-  not be present in a modern day XML feed and the plugin does not account for them.
+  not be present in a modern-day XML feed and the plugin does not account for them.
 
   While the plugin should be able to handle most XML and JSON data you throw at it, we can't guarantee that it will 
   work with every source in the world. There may be a way to modify the plugin to handle it, so please report any parse 
