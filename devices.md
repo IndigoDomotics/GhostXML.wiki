@@ -46,6 +46,11 @@
   `http://www.website.com/filename%20with%20spaces.json`  
   `file:///Users/username/filename%20with%20spaces.xml`  
 
+  Note that it's best if you're linking to a static resource. This is especially important if you're linking to a local
+  IP address. Targets with dynamic IP addresses are discouraged since the IP of the target source could change at any
+  time. If linking to If the location of the target changes, the plugin will report an `IOError` to the log and 
+  register an error state for the device (with a corresponding red icon).
+
 ### Authentication  
   ![Plugin Configuration Dialog](img/img_deviceConfigDialogAuthTypes.png)
   
