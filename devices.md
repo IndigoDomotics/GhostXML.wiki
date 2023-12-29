@@ -57,8 +57,10 @@
   The plugin supports resources that require different types of  authentication--such as when a site requires a 
   username and password--as long as the resource supports basic, digest, or token authentication. If authentication is 
   required for your resource, select the appropriate method and enter the required credentials. It is up to you to 
-  determine whether basic, digest or token authentication is appropriate for your resource. *(Note that older versions 
-  of the plugin also required users to tick a 'Use Authentication' box. This is no longer required.)*
+  determine whether basic, digest or token authentication is appropriate for your resource. 
+  
+> [!NOTE]
+> Older versions of the plugin also required users to tick a 'Use Authentication' box. This is no longer required.
 
 #### Basic  
 ![Plugin Configuration Dialog](img/img_authTypeBasic.png)
