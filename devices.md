@@ -114,12 +114,12 @@
 
   The following is an example a curl command string (this formatting is for a particular API and is known to work):
     
-    ```
-    -H "Authorization: Bearer [API KEY VALUE]" \
-    -H "Content-Type: application/json" \
-    -X POST \
-    -d '{ "query": "{viewer {homes {consumption(resolution: HOURLY, last: 1) {nodes {from to totalCost unitCost unitPrice unitPriceVAT consumption consumptionUnit }} meteringPointData {estimatedAnnualConsumption } currentSubscription {priceInfo {current {total energy tax startsAt }}}}}}" }'
-    ```
+```
+-H "Authorization: Bearer [API KEY VALUE]" \
+-H "Content-Type: application/json" \
+-X POST \
+-d '{ "query": "{viewer {homes {consumption(resolution: HOURLY, last: 1) {nodes {from to totalCost unitCost unitPrice unitPriceVAT consumption consumptionUnit }} meteringPointData {estimatedAnnualConsumption } currentSubscription {priceInfo {current {total energy tax startsAt }}}}}}" }'
+```
 
   *Given the advanced nature of raw curl commands, the source-specific natures of the commands required, and the 
   complexities of proper formatting, it is not possible to guarantee support in order to make this feature work for 
