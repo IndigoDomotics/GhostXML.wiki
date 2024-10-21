@@ -6,7 +6,7 @@
   Note that the plugin supports changing back and forth between device types. In other words, a device initially 
   established as a String Type can be changed to a Real Type without recreating the device.
 
-  ![Device Configuration Dialog](img/img_deviceConfigDialog.png)
+<img src="https://github.com/IndigoDomotics/GhostXML/wiki/img/img_deviceConfigDialog.png" style="float: right; margin-left: 10px;" alt="Device Configuration Dialog">
 
 ### Feed Type  
   The plugin presently supports two types of data sources--JSON and XML. Choose the proper feed type using the dropdown 
@@ -52,8 +52,8 @@
   register an error state for the device (with a corresponding red icon).
 
 ### Authentication  
-  ![Plugin Configuration Dialog](img/img_deviceConfigDialogAuthTypes.png)
-  
+  <img src="https://github.com/IndigoDomotics/GhostXML/wiki/img/img_deviceConfigDialogAuthTypes.png" style="float: right; margin-left: 10px;" alt="Device Configuration Dialog">
+
   The plugin supports resources that require different types of  authentication--such as when a site requires a 
   username and password--as long as the resource supports basic, digest, or token authentication. If authentication is 
   required for your resource, select the appropriate method and enter the required credentials. It is up to you to 
