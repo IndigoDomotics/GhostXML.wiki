@@ -1,4 +1,4 @@
-Beginning with GhostXML v2024.0.1, there is one dependency that need to be installed with the plugin.
+Beginning with GhostXML v2024.0.1, there is one dependency that needs to be installed with the plugin.
 
 |   Resource    | Version                                                                                              |
 |:-------------:|------------------------------------------------------------------------------------------------------|

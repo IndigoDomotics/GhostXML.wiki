@@ -27,12 +27,10 @@ state value for your purpose.) This trigger will fire the CHARGING action item.
 ---
 
 ### Refresh Data for All Devices  
-Invoking this action item will cause all  devices to refresh their data. It will not cause a new CSV observations to be
-saved.
+Invoking this action item will cause all devices to refresh their data.
 
 ---
 
 ### Refresh Data for Device  
-Invoking this action item will cause a single specified device to refresh its data. It will not cause a new CSV
-observation to be saved.
+Invoking this action item will cause a single specified device to refresh its data.
 

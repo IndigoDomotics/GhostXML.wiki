@@ -48,13 +48,13 @@
 
   Note that it's best if you're linking to a static resource. This is especially important if you're linking to a local
   IP address. Targets with dynamic IP addresses are discouraged since the IP of the target source could change at any
-  time. If linking to If the location of the target changes, the plugin will report an `IOError` to the log and 
+  time. If the location of the target changes, the plugin will report an `IOError` to the log and 
   register an error state for the device (with a corresponding red icon).
 
 ### Authentication  
   <img src="https://github.com/IndigoDomotics/GhostXML/wiki/img/img_deviceConfigDialogAuthTypes.png" style="float: right; margin-left: 10px;" alt="Device Configuration Dialog">
 
-  The plugin supports resources that require different types of  authentication--such as when a site requires a 
+  The plugin supports resources that require different types of authentication--such as when a site requires a 
   username and password--as long as the resource supports basic, digest, or token authentication. If authentication is 
   required for your resource, select the appropriate method and enter the required credentials. It is up to you to 
   determine whether basic, digest or token authentication is appropriate for your resource. 
@@ -72,11 +72,11 @@
 > Use caution with basic authentication as your username and password are sent (by definition) as clear text. Anyone 
 > that can intercept the call will be able to see your username and password.  
   
-  Basic authentication should  generally only be used when another layer of security is available (like using 
+  Basic authentication should generally only be used when another layer of security is available (like using 
   https:// or for traffic limited to your local LAN.)
     
 #### Bearer
-  ![Plugin Configuration Dialog](img/img_authTypeBasic.png)
+  ![Plugin Configuration Dialog](img/img_authTypeBearer.png)
 
   Bearer authentication uses a token to confirm authority. Use this type of authentication only when bearer 
   authentication is required by the target server. 
@@ -95,7 +95,7 @@
   ![Plugin Configuration Dialog](img/img_authTypeToken.png)
   Token authentication: Supports a limited token authentication scheme in which:  
   1) the token is requested in an HTML POST request is sent to the URL provided in Link URL in the form 
-     `"pwd": "{{<PASSWORD>}}}"` and  
+     `"pwd": "{{<PASSWORD>}}"` and  
   1) The token can be added at the end of each request in the form: `?access_token=<TOKEN>`
 
   This has been demonstrated to work with the RainMachine irrigation controller. Other services might also work. Should 
@@ -107,12 +107,12 @@
   It is recommended that only advanced users use raw curl commands, which require a very specific (and picky) 
   formatting of commands. To use a raw curl command, enter the base url information in the URL/Path field. Then add
   individual curl commands within the Curl Commands field. Each command should be entered on its own line (or as one 
-  continuous string with no quotes), and the commands should not contain any stray  spaces or returns within the Curl 
+  continuous string with no quotes), and the commands should not contain any stray spaces or returns within the Curl 
   Commands field. To advance to a new line within the Curl Commands field, hold down the OPTION key while hitting 
   enter. Note that each line (with the notable exception of the last line) is followed by a space and a backslash 
   (without quotes): ` " \"` to escape the linebreak.
 
-  The following is an example a curl command string (this formatting is for a particular API and is known to work):
+  The following is an example of a curl command string (this formatting is for a particular API and is known to work):
     
 ```
 -H "Authorization: Bearer [API KEY VALUE]" \
@@ -134,3 +134,5 @@
   (see the image below).
 
   ![Plugin Configuration Dialog](img/img_url_substitutions.png)
+
+Substitutions are also available for raw Curl configurations.

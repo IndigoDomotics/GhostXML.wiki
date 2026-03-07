@@ -9,8 +9,7 @@ structure and add the states automatically. Similarly, if the XML or JSON source
 will disappear from the device states list.
 
 As noted above, the plugin supports XML and JSON feeds.  It also includes the ability to perform variable substitutions
-within a URL, and provides a facility for Basic and Digest Authentication for downloading data from sites that require a
-username and password.
+within a URL, and provides a facility for Basic, Digest, Bearer, Token, and Raw Curl connections.
 
 > [!NOTE]
 > The plugin's need for Internet access will depend on the data sources used. If you limit use to data sources on
