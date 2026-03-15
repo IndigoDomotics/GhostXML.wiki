@@ -24,7 +24,13 @@
 ### Max Retries  
   The Max Retries feature controls how many times the plugin will attempt to connect to the data service before 
   automatically disabling itself. If the limit is exceeded, the plugin will disable the device and (if configured) fire 
-  a trigger that can be used to notify the user that the device has been disabled.
+  a trigger that can be used to notify the user that the device has been disabled. The number max retries has an upper 
+  bound of 100.
+
+> [!NOTE]
+> If max retries is set to -1, the device will never be disabled, regardless of the number of failed attempts. When the 
+> first failure occurs, the plugin will log a notice to the Indigo events log indicating that the device is configured 
+> as keep alive and will not be disabled. (Feature added in plugin v2025.2.1.)
 
 ### Disable SQL Logging
   This feature will keep Indigo from logging the state changes of the subject device. New devices have this feature 
