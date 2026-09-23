@@ -33,8 +33,8 @@
   If your feed's data source requires authentication, it might be one of the following types:
 
 #### Basic Authentication  
-  Basic authentication using the plugin is achieved by adding your username and password as a part of the feed's URL. 
-  This is done using the following convention: `https://username:password@www.resource.com/foo.xml` Note that digest 
+  Basic authentication using the plugin is achieved by selecting "Basic" as the authentication type in the device
+  configuration dialog and entering your username and password in the fields provided. Note that digest
   authentication is the preferred method since basic authentication sends your username and password as clear text 
   (unencrypted text) which may be viewed by anyone.
 

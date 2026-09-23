@@ -54,8 +54,9 @@
 
   Note that it's best if you're linking to a static resource. This is especially important if you're linking to a local
   IP address. Targets with dynamic IP addresses are discouraged since the IP of the target source could change at any
-  time. If the location of the target changes, the plugin will report an `IOError` to the log and 
-  register an error state for the device (with a corresponding red icon).
+  time. If the location of the target changes, the plugin will report a specific error to the log describing what
+  happened (e.g., DNS resolution failure, connection refused, timeout, TLS/certificate error, or a missing local
+  file) and register an error state for the device (with a corresponding red icon).
 
 ### Authentication  
   <img src="https://github.com/IndigoDomotics/GhostXML/wiki/img/img_deviceConfigDialogAuthTypes.png" style="float: right; margin-left: 10px;" alt="Device Configuration Dialog">

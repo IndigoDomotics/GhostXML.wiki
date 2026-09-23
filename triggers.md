@@ -5,5 +5,5 @@ protect Indigo resources by reducing unproductive communication effort.
 
 ![GhostXML Logo](img/img_device_reenable_event.png) 
 
-See the [tutorials](https://github.com/IndigoDomotics/GhostXML/wiki/tutorials#automatic-device-(re)enabling) page for
-instructions on how to automatically re-attempt communication at a later time to let the system "repair itself".
+See the [tutorials](https://github.com/IndigoDomotics/GhostXML/wiki/tutorials) page for instructions on how to
+automatically re-attempt communication at a later time to let the system "repair itself" (coming soon).

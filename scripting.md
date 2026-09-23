@@ -51,8 +51,8 @@ plugin.executeAction("refresh_data_for_dev", 1186207654)
 <kbd>refresh_data_for_dev</kbd>    
 <kbd>1186207654</kbd> (Device ID - int - required)
 
-The device does not require any other parameters. If you include a props dictionary it will be ignored. If you receive a
-`ValueError`, it is likely that you have not included a valid Indigo device ID. If you receive an `ArgumentError` it is
-likely that you did not include a device ID or that the value is not in the proper format (i.e., providing the device ID
-as a string instead of a required integer.) You must use the device ID--Indigo does not accept a device name in this
-situation.
+The device does not require any other parameters. If you include a props dictionary it will be ignored. If you receive an
+`ArgumentError` it is likely that you did not include a device ID or that the value is not in the proper format (i.e.,
+providing the device ID as a string instead of a required integer.) You must use the device ID--Indigo does not accept a
+device name in this situation. If the device ID doesn't correspond to an active GhostXML device, the call will not raise
+an error--the plugin logs a warning to the Events log and does nothing.
